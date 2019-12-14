@@ -1,2 +1,4 @@
-- [주저리 주저리]()
-- [기능요구사항]()
+- 잡담
+    - [주저리 주저리](https://github.com/eunsukko/jwp-di/wiki/%EC%A3%BC%EC%A0%80%EB%A6%AC-%EC%A3%BC%EC%A0%80%EB%A6%AC)
+- 구현
+    - [기능요구사항]()
